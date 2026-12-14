@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "functions": {
+    "api/analyze.py": { "includeFiles": "{pulse/**,config/**,data/reviews_raw.csv}", "maxDuration": 30 },
+    "api/approve.py": { "includeFiles": "{pulse/**,config/**}", "maxDuration": 10 },
+    "api/publish.py": { "includeFiles": "{pulse/**,config/**}", "maxDuration": 30 },
+    "api/mcp.py": { "includeFiles": "{pulse/**,config/**}", "maxDuration": 30 }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "no-referrer" }
+      ]
+    }
+  ]
+}

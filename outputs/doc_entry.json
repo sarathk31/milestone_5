@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "top_themes": [
+    {
+      "theme": "Customer support and account servicing",
+      "low_rated_reviews": 198,
+      "share_pct": 17.9
+    },
+    {
+      "theme": "Trading reliability: lag, glitches and order execution",
+      "low_rated_reviews": 178,
+      "share_pct": 16.1
+    },
+    {
+      "theme": "Charges and brokerage transparency",
+      "low_rated_reviews": 132,
+      "share_pct": 11.9
+    }
+  ],
+  "weekly_pulse": "## Groww Weekly Product Pulse: week ending 29 Nov 2026\nBased on 11,059 Play Store reviews (7 Sep to 29 Nov 2026); 1,105 rated 1-3 stars were clustered.\n\n**Top themes**\n1. Customer support: 198 low-rated reviews (17.9%)\n2. Trading reliability: 178 low-rated reviews (16.1%)\n3. Charges and brokerage: 132 low-rated reviews (11.9%)\n\n**What users say**\n> \"Worst customer care service, no reply for last few of my complaints till now\" (1★, 21 Sep)\n> \"delay chart, slow chart sometimes stuck. and lots of bugs in this app\" (3★, 20 Sep)\n> \"This is one of the worst trading apps I have used. Whenever I sell stocks, the per-order charges and other deductions are not clearly displayed. Customers should be able to see the complete brokerage, transaction charges, taxes, and total deductions before confirming every order.\" (3★, 9 Nov)\n\n**Key observation**\nCustomer support leads, with 198 of 1,105 low-rated reviews. This week app experience and features rose to 17.8% of low-rated reviews, from 10.6% before. 17 reviews tie per-trade charges (brokerage, DP, taxes) to words like \"hidden\", \"not shown\" or \"deducted\".\n\n**Action ideas**\n1. Fast-track money-at-risk tickets (failed exits, stuck funds) with a same-day callback target.\n2. Gate releases on order latency and failure rate; show a status banner during market-hours incidents.\n3. Show an estimate of brokerage, DP charge and taxes on the order screen before the user confirms.",
+  "identified_fee_issue": {
+    "fee": "Brokerage, DP and other charges deducted on stock trades",
+    "confused_reviews": 17,
+    "reviews_mentioning_fee": 96
+  },
+  "explanation_bullets": [
+    "Brokerage is ₹20 or 0.1% of the order value per executed order, whichever is lower, with a minimum of ₹5. It applies to both buy and sell orders.",
+    "Selling shares from your demat holdings adds a DP charge of ₹20.00 per sell order: ₹3.50 to the depository plus ₹16.50 to Groww (women first holders pay ₹3.25 to the depository). Intraday trades have no DP charge.",
+    "The DP charge is per sell order, not per share. If the sell value is under ₹100, Groww waives its ₹16.50 and only the depository fee applies.",
+    "Statutory charges are added on top: STT (0.1% on delivery buy and sell, 0.025% on intraday sell), stamp duty on buys, exchange transaction charges and the SEBI turnover fee.",
+    "18% GST is charged on brokerage, DP charges, exchange transaction charges and the SEBI fee.",
+    "The full breakdown appears after the end-of-day bill: Stock F&O Balance > All Transactions > select the trade, and in the contract note emailed that evening (also under Reports)."
+  ],
+  "source_links": [
+    "https://groww.in/pricing",
+    "https://groww.in/help/stocks/sx-pricing/where-can-i-see-the-fees-i-ve-been-charged--43"
+  ],
+  "last_checked": "30 Nov 2026"
+}

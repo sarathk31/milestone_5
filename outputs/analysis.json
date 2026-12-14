@@ -1,0 +1,233 @@
+{
+  "analysis": {
+    "window": {
+      "start": "2026-09-07",
+      "end": "2026-11-29",
+      "weeks": 12,
+      "this_week_start": "2026-11-23"
+    },
+    "counts": {
+      "reviews": 11059,
+      "analysed": 2720,
+      "unclassified": 1277,
+      "issue_reviews": 1105,
+      "this_week_reviews": 723,
+      "ratings": {
+        "1": 1121,
+        "2": 154,
+        "3": 284,
+        "4": 889,
+        "5": 8611
+      },
+      "avg_rating": 4.42
+    },
+    "themes": [
+      {
+        "key": "support",
+        "name": "Customer support and account servicing",
+        "short": "Customer support",
+        "reviews": 227,
+        "issue_reviews": 198,
+        "avg_rating": 1.57,
+        "share_of_issues": 17.9,
+        "this_week_share": 13.7,
+        "baseline_share": 18.2,
+        "trend_pp": -4.5,
+        "top_terms": [
+          "agent",
+          "support",
+          "ticket",
+          "kyc",
+          "customer",
+          "login"
+        ]
+      },
+      {
+        "key": "reliability",
+        "name": "Trading reliability: lag, glitches and order execution",
+        "short": "Trading reliability",
+        "reviews": 234,
+        "issue_reviews": 178,
+        "avg_rating": 2.14,
+        "share_of_issues": 16.1,
+        "this_week_share": 13.7,
+        "baseline_share": 16.3,
+        "trend_pp": -2.6,
+        "top_terms": [
+          "bugs",
+          "bug",
+          "execution",
+          "hanging",
+          "hang",
+          "execute"
+        ]
+      },
+      {
+        "key": "charges",
+        "name": "Charges and brokerage transparency",
+        "short": "Charges and brokerage",
+        "reviews": 202,
+        "issue_reviews": 132,
+        "avg_rating": 2.55,
+        "share_of_issues": 11.9,
+        "this_week_share": 15.1,
+        "baseline_share": 11.7,
+        "trend_pp": 3.4,
+        "top_terms": [
+          "charging",
+          "charged",
+          "charge",
+          "hidden",
+          "gst",
+          "brokerage"
+        ]
+      },
+      {
+        "key": "experience",
+        "name": "App experience and feature requests",
+        "short": "App experience and features",
+        "reviews": 644,
+        "issue_reviews": 122,
+        "avg_rating": 4.28,
+        "share_of_issues": 11.0,
+        "this_week_share": 17.8,
+        "baseline_share": 10.6,
+        "trend_pp": 7.2,
+        "top_terms": [
+          "indicator",
+          "easy",
+          "managing",
+          "interface",
+          "smooth",
+          "indicators"
+        ]
+      },
+      {
+        "key": "money",
+        "name": "Money movement: withdrawals, deposits and US stocks",
+        "short": "Money movement",
+        "reviews": 136,
+        "issue_reviews": 90,
+        "avg_rating": 2.4,
+        "share_of_issues": 8.1,
+        "this_week_share": 11.0,
+        "baseline_share": 7.9,
+        "trend_pp": 3.1,
+        "top_terms": [
+          "redemption",
+          "usd",
+          "dollar",
+          "credited",
+          "deposit",
+          "wallet"
+        ]
+      }
+    ]
+  },
+  "quotes": [
+    {
+      "text": "Worst customer care service, no reply for last few of my complaints till now",
+      "rating": 1,
+      "date": "2026-09-21",
+      "theme": "support",
+      "review_id": "30fc6cf8-2776-4b89-b27e-78bb96f38d0b",
+      "thumbs_up": 374
+    },
+    {
+      "text": "delay chart, slow chart sometimes stuck. and lots of bugs in this app",
+      "rating": 3,
+      "date": "2026-09-20",
+      "theme": "reliability",
+      "review_id": "3b7a8aed-9b5f-467a-9056-c301d7555dd1",
+      "thumbs_up": 40
+    },
+    {
+      "text": "This is one of the worst trading apps I have used. Whenever I sell stocks, the per-order charges and other deductions are not clearly displayed. Customers should be able to see the complete brokerage, transaction charges, taxes, and total deductions before confirming every order.",
+      "rating": 3,
+      "date": "2026-11-09",
+      "theme": "charges",
+      "review_id": "2c7dcabf-fbb6-4e3e-9213-d64d2ef670a4",
+      "thumbs_up": 63
+    }
+  ],
+  "fee": {
+    "chosen": {
+      "key": "trade_charges",
+      "label": "Brokerage, DP and other charges deducted on stock trades",
+      "short": "per-trade charges (brokerage, DP, taxes)",
+      "mentions": 96,
+      "confused": 17,
+      "has_explainer": true
+    },
+    "top_detected": "trade_charges",
+    "table": [
+      {
+        "key": "trade_charges",
+        "label": "Brokerage, DP and other charges deducted on stock trades",
+        "short": "per-trade charges (brokerage, DP, taxes)",
+        "mentions": 96,
+        "confused": 17,
+        "has_explainer": true
+      },
+      {
+        "key": "us_stocks",
+        "label": "US stocks fees and deposits",
+        "short": "US stocks fees",
+        "mentions": 23,
+        "confused": 5,
+        "has_explainer": false
+      },
+      {
+        "key": "mtf_interest",
+        "label": "MTF interest and pledge charges",
+        "short": "MTF interest",
+        "mentions": 19,
+        "confused": 5,
+        "has_explainer": false
+      },
+      {
+        "key": "penalties",
+        "label": "Delayed payment and auto square-off charges",
+        "short": "penalty charges",
+        "mentions": 6,
+        "confused": 1,
+        "has_explainer": false
+      },
+      {
+        "key": "account_charges",
+        "label": "Account and service charges (DDPI, number change, account opening)",
+        "short": "account service charges",
+        "mentions": 6,
+        "confused": 1,
+        "has_explainer": false
+      }
+    ],
+    "evidence_count": 17,
+    "examples": [
+      {
+        "text": "This is one of the worst trading apps I have used. Whenever I sell stocks, the per-order charges and other deductions are not clearly displayed. Customers should be able to see the complete brokerage, transaction charges, taxes, and total deductions before confirming every order.",
+        "rating": 3,
+        "date": "2026-11-09",
+        "theme": "fee",
+        "review_id": "2c7dcabf-fbb6-4e3e-9213-d64d2ef670a4",
+        "thumbs_up": 63
+      },
+      {
+        "text": "Grow charges excessively high fees for F&O trading, including brokerage, platform charges, and other hidden costs. Please review your charges and try to offer more competitive pricing. There are better trading apps available in the market with lower charges. You should work on improving your pricing to retain customers.",
+        "rating": 1,
+        "date": "2026-11-09",
+        "theme": "fee",
+        "review_id": "e5a26b3d-b106-4ef9-96a9-09104f4c74fb",
+        "thumbs_up": 38
+      },
+      {
+        "text": "using it since a year and I can say that it has good interface but it's the highest-charging app. Hidden charges on cancelled/unexecuted orders eat up most of your F&O profit. Withdrawals take 5-7 days and support is unhelpful. Not recommended if you are trading with low profit margin as you will be loser even with profit, grow will eat all your profit through margin and charges.",
+        "rating": 1,
+        "date": "2026-09-13",
+        "theme": "fee",
+        "review_id": "3cfb3c39-de11-43dd-baf3-ab48b1444dd6",
+        "thumbs_up": 35
+      }
+    ]
+  }
+}
