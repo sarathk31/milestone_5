@@ -6,9 +6,11 @@ after a person approves, logs both to a **Google Doc** and creates a **Gmail dra
 
 NextLeap milestone: *Review intelligence + MCP workflow*. Product: **Groww** (same as the Milestone 4 FAQ assistant).
 
-- **Live app:** _add the Vercel URL after deployment_
+- **Live app:** https://milestone5-cp4w.vercel.app (MCP endpoint: `https://milestone5-cp4w.vercel.app/api/mcp`)
+- **Code:** https://github.com/sarathk31/milestone_5
 - **Outputs from the real run:** [`outputs/weekly_pulse.md`](outputs/weekly_pulse.md) · [`outputs/fee_explainer.md`](outputs/fee_explainer.md) · [`outputs/doc_entry.json`](outputs/doc_entry.json) · [`outputs/email_draft.txt`](outputs/email_draft.txt)
 - **Reviews:** [`data/reviews_raw.csv`](data/reviews_raw.csv) (full, 11,059 rows) · [`data/reviews_sample.csv`](data/reviews_sample.csv) (sample)
+- **Approved actions:** [Google Doc entry](docs/doc_entry_screenshot.png) · [Gmail draft](docs/email_draft_screenshot.png) (created after approval, not sent)
 - **Sources:** [`docs/sources.md`](docs/sources.md) · **Google setup:** [`docs/google_setup.md`](docs/google_setup.md)
 
 ## What the run found (7 Sep to 29 Nov 2026)
